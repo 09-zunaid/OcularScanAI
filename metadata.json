@@ -1,0 +1,7 @@
+{
+  "name": "OcularScan AI",
+  "description": "Advanced Ocular Disease Detection using Deep Learning and Gemini Multimodal Analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

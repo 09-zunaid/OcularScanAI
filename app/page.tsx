@@ -426,16 +426,14 @@ export default function OcularDiseaseDetection() {
             </motion.div>
 
             {/* Model Info Grid */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="flex justify-center">
               {[
-                { icon: <ShieldCheck className="text-blue-500" />, title: "VGG-19", desc: "Feature Extraction" },
-                { icon: <Activity className="text-pink-500" />, title: "ResNet-50", desc: "Residual Learning" },
-                { icon: <BookOpen className="text-purple-500" />, title: "ViT-L/16", desc: "Global Context" }
+                { icon: <Activity className="text-pink-500" />, title: "ResNet50 + LBP", desc: "Residual Local Patterns" },
               ].map((model, i) => (
                 <motion.div 
                   key={i}
                   whileHover={{ y: -5 }}
-                  className="glass-card rounded-3xl p-6 flex flex-col items-center text-center group cursor-pointer"
+                  className="glass-card rounded-3xl p-6 flex flex-col items-center text-center group cursor-pointer max-w-sm w-full"
                   onClick={() => alert(`Viewing details for ${model.title}...`)}
                 >
                   <div className="w-12 h-12 bg-white rounded-2xl flex items-center justify-center mb-4 shadow-sm group-hover:shadow-md transition-all">
